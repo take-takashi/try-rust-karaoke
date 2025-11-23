@@ -1,0 +1,8 @@
+[package]
+name = "karaoke-rs01"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+hound = "3.5.1"
+symphonia = { version = "0.5.5", features = ["all"] }
