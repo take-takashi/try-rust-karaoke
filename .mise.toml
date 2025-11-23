@@ -1,2 +1,23 @@
 [tools]
 rust = "1.91.1"
+
+[tasks.karaoke-rs01-build]
+usage = '''
+flag "-i --input <input>"
+flag "-o --output <output>"
+'''
+run = '''
+cd karaoke-rs01
+cargo build
+'''
+
+[tasks.karaoke-rs01-run]
+usage = '''
+flag "-i --input <input>" default="../data/input.flac"
+flag "-o --output <output>" default="../data/output.wav"
+flag "-m --midgain <midgain>" default="0.2"
+'''
+dir = "karaoke-rs01"
+run = '''
+cargo run ${usage_input} ${usage_output} ${usage_midgain}
+'''
